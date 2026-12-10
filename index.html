@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa"><meta name="description" content="A clear view of your semester workload, deadlines, and study progress.">
+  <title>Semester Radar</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#dashboard" aria-label="Semester Radar home"><span class="brand-mark">◉</span><span>semester<span class="brand-light">radar</span></span></a>
+    <div class="sidebar-label">WORKSPACE</div>
+    <nav class="nav-list" aria-label="Main navigation">
+      <button class="nav-item active" data-view="dashboard"><span>⌂</span>Dashboard</button>
+      <button class="nav-item" data-view="subjects"><span>▦</span>My Subjects</button>
+      <button class="nav-item" data-view="assignments"><span>☷</span>Assignments</button>
+      <button class="nav-item" data-view="calendar"><span>▦</span>Calendar</button>
+      <button class="nav-item" data-view="analytics"><span>⌁</span>Analytics</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="sidebar-label">PREFERENCES</div><button class="nav-item" data-view="settings"><span>⚙</span>Settings</button>
+      <div class="theme-switch"><span class="theme-symbol">☼</span><span>Appearance</span><select id="theme-select" aria-label="Appearance"><option value="light">Light</option><option value="dark">Dark</option><option value="system">System</option></select></div>
+      <div class="sidebar-user"><div class="avatar" id="user-avatar">S</div><div><strong id="user-name-side">Student</strong><small id="user-college-side">Your semester, in view</small></div><button class="icon-button" data-view="settings" aria-label="Settings">···</button></div>
+    </div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="icon-button mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button><div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="page-title">Dashboard</strong></div>
+      <div class="top-actions"><div class="today-label" id="header-date"></div><button class="icon-button notification-button" id="notifications-button" aria-label="Notifications">♧<i id="notification-dot"></i></button><button class="button primary add-task-global">＋ <span>Add task</span></button></div>
+    </header>
+    <div id="view-root" class="view-root"></div>
+  </main>
+</div>
+<div id="modal-root"></div><div id="toast-region" aria-live="polite" aria-atomic="true"></div>
+<script src="js/app.js"></script>
+</body></html>
