@@ -53,14 +53,6 @@ Then open `http://localhost:8000`.
 
 Application data is stored in the browser's localStorage under the `semesterRadar.v1` key. Data remains on that browser profile and does not synchronize across devices. Export a JSON backup before clearing browser storage or moving devices. Import validates the supported schema before offering to replace current app data.
 
-## Screenshots
-
-Add screenshots here, for example:
-
-```text
-![Dashboard](screenshots/dashboard.png)
-![Calendar](screenshots/calendar.png)
-```
 
 ## Known limitations
 
